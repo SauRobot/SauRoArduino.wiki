@@ -5,4 +5,4 @@ RFID'nin çalışabilmesi gerekenler, arduino, RFID, bread bord, jumper kablo ve
 
 Bu proje bana donanımda neler yapabileceğimi öğretti. Yeni fikirler üretmemi sağladı ve her fikir için ona uygun donanım parçaları olduğunu öğrendim. Arduino ile uğraşırken kodu yazmadan önce kullanacağımız donanım kısmını yapmalıyız. Çünkü elimizde donanım olmayınca yazdığımız kodun çalışıp çalışmadığını anlayamıyoruz. Ve her sitede her donanım için tam bir açıklama olmuyor. Bu projeyi bir çok araştırmaların sonucunda yaptım. Kısacası bu proje sayesinde donanımı nasıl kullanacağımı öğrendim.  
  
-                                                                                    Elif Esra GÖRGÜLÜ
+  Elif Esra GÖRGÜLÜ
